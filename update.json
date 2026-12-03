@@ -65,5 +65,15 @@
       }
     }
   ],
-  "notices": []
+  "notices": [
+    {
+      "id": "n202612030655",
+      "type": "update",
+      "title": "বাধ্যতামূলক update — EditX 0.23.0",
+      "date": "2026-12-03",
+      "text": "Creative Assistant খুলে আগে Creative Assistant update করুন, তারপর EditX-এর পাশে Update চাপুন। এরপর account খুলে Activation Key নিন — Key ছাড়া নতুন EditX চলবে না।",
+      "button": "Update করুন",
+      "until": "2027-01-02"
+    }
+  ]
 }
