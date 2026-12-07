@@ -35,7 +35,7 @@ Photoshop-এ: Plugins → **PS Bar**।
 ## এখনকার version
 | Plugin | Version |
 |---|---|
-| EditX | 0.24.0 |
+| EditX | 0.24.1 |
 | Smart Timeline | 0.1.1 |
 | PS Bar | 0.5.0 |
 
