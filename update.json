@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:20:01.759Z",
+  "updated": "2026-12-07T12:08:40.751Z",
   "manager": {
     "version": "1.4.1",
     "mac": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261205-1217/Creative-Assistant-1.4.1-mac.dmg",
@@ -15,18 +15,18 @@
       "description_bn": "Premiere Pro-র জন্য এক জায়গায় সব tool, Premiere-এর Tools panel-এর মতো সরু বার। Sequence Option: সাইজ (16:9, 4:5, 9:16 বা নিজের মাপ) আর frame rate বেছে নতুন sequence, নাম project অনুযায়ী (যেমন 47.1 (9x16))। Adjustment Layer আর Color Matte: In/Out, select করা clip বা playhead থেকে ৫ সেকেন্ডে, খালি track-এ। PR Organizer: project-এর file-গুলো Video, Audio, Images, Graphics, Sequences bin-এ সাজায়; কোনো sequence-এ ব্যবহার না হওয়া file লাল \"Delete if you want\" bin-এ। Text Presets: বাংলা আর English টেক্সট — double-click বা টেনে timeline-এ, চাইলে sound সহ; Basic Text, Premium Text আর Text Editor। Voice Enhancer: select করা clip বা পুরো timeline-এর কণ্ঠ Adobe Podcast দিয়ে পরিষ্কার (Creative Assistant চালু থাকতে হবে)। Animations: After Effects-এর মতো animation এক ক্লিকে — In/Out, Loop, Wiggle আর নিজের preset। Sequence Library: sequence-এর পছন্দের অংশ নিজের library-তে রেখে অন্য project-এ টেনে বসান। Motion Tracker: motion tracking — কোনো জিনিসের সাথে টেক্সট, ছবি বা ভিডিও লাগিয়ে দিন। PR Paste আর PR Snapshot: copy করা ছবি বা playhead-এর frame সরাসরি Project panel-এ; Shift-click করলে timeline-এও। Auto Subtitles: বাংলা কথা থেকে নিজে subtitle — Reels ধাঁচ (বলা শব্দ রঙিন, ১১ রকম highlight) বা সাধারণ লাইন; বসানোর আগে লেখা ঠিক করা যায় (Google Gemini-র free key লাগে)। Black Fade: ফ্রেমের নিচে নরম কালো gradient এক ক্লিকে। Label: select করা clip-এ এক ক্লিকে রঙ। Nest: এক ক্লিকে nest, Shift-click-এ unnest। Silence Cut: চুপ থাকা অংশ খুঁজে কেটে ফাঁক বন্ধ করে; Jump Cut Zoom, Smooth Cut আর J/L Cut। Smart Editor: AI কথা পড়ে ভুল, আবার-বলা, উম-আ আর পেছনের লোকের সাথে কথা কেটে দেয়, আপনার ঠিক করা থেকে শেখে, আগের sequence-এর backup রাখে। Color Presets: এক ক্লিকে সিনেমার রং (adjustment layer-এ)। Visual Effects: Hand Drawn, Wave Warp, RepeTile। Transitions: cut-এর উপর কার্ড টেনে দিন — Zoom, Slide, Whip, Spin, Blur, Flash, Glitch, Light Leak, Shape আর Premium-এ AI Cutout; sound সহ, এক Ctrl+Z-এ ফেরানো যায়। Graph: keyframe-এ ease curve এক ক্লিকে — ৩২টা preset বা নিজের হাতল, সাথে Anchor Point grid (ছবি না সরিয়ে anchor সরায়)। Tool Guide: কোনো tool-এর উপর mouse একটু রাখলে ছোট ভিডিওতে দেখায় কীভাবে কাজ করে।",
       "host": "premiere",
       "category": "Plugins",
-      "version": "0.23.1",
+      "version": "0.24.0",
       "website": "",
       "thumbnail": "",
       "openHint": "Window → Extensions → EditX",
       "settings": "prbar",
       "signed": false,
       "license": true,
-      "min": "0.23.1",
-      "notes": "বাধ্যতামূলক update: সহজ নতুন tool-নাম (Smart Editor, Auto Subtitles, Voice Enhancer…), Duplicate Nest, Text Presets নিজে চলে, Black Fade বড়-ছোট ও উপরে-নিচে, speed বদলানো clip-এ sound ঠিক, Voice Enhancer-এ ১১০% clip।",
+      "min": "0.24.0",
+      "notes": "বাধ্যতামূলক update — EditX 0.24.0: নতুন Home (New Sequence, Clip Info, Replace), Copy Effects, এক Ctrl+Z-এ ফেরানো, নতুন সাজানো Add-On list (English/বাংলা), নতুন EditX লোগো, Graph-এ দুটো keyframe বেছে গ্রাফ, ৪টা নতুন Glow Titles। update-এর পর Premiere একবার বন্ধ করে আবার খুলুন।",
       "source": {
         "type": "url",
-        "url": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261205-1217/com.creativeassistant.premierebar-0.23.1.zip"
+        "url": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261207-1206/com.creativeassistant.premierebar-0.24.0.zip"
       }
     },
     {
