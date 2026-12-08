@@ -4,7 +4,7 @@
     "version": "1.4.2",
     "mac": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261208-1116/Creative-Assistant-1.4.2-mac.dmg",
     "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261208-1116/Creative-Assistant-1.4.2-windows-setup.exe",
-    "notes": "নতুন: Music & SFX-এ EditX Library — ৩০০+ বাছাই করা ফ্রি sound আর music, My Sounds (নিজের ফোল্ডার), Recent। Transition-এর নতুন sound। নতুন sequence এখন পুরনোটার পরে খোলে। Creative Assistant: Install/Update-এ কত % হলো দেখা যাবে; Mac-এ আর Keychain password চাইবে না (একবার আবার login করতে হবে)।",
+    "notes": "নতুন: Music & SFX-এ EditX Library — ৩০০+ বাছাই করা ফ্রি sound আর music, My Sounds (নিজের ফোল্ডার), Recent। Transition-এর নতুন sound। নতুন sequence এখন পুরনোটার পরে খোলে। Creative Assistant: Install/Update-এ কত % হলো দেখা যাবে; Mac-এ Keychain password-এর ঝামেলা শেষ (একবার আবার login করতে হবে)।",
     "min": "1.4.1"
   },
   "products": [
@@ -23,7 +23,7 @@
       "signed": false,
       "license": true,
       "min": "0.24.0",
-      "notes": "নতুন: Music & SFX-এ EditX Library — ৩০০+ বাছাই করা ফ্রি sound আর music, My Sounds (নিজের ফোল্ডার), Recent। Transition-এর নতুন sound। নতুন sequence এখন পুরনোটার পরে খোলে। Creative Assistant: Install/Update-এ কত % হলো দেখা যাবে; Mac-এ আর Keychain password চাইবে না (একবার আবার login করতে হবে)।",
+      "notes": "নতুন: Music & SFX-এ EditX Library — ৩০০+ বাছাই করা ফ্রি sound আর music, My Sounds (নিজের ফোল্ডার), Recent। Transition-এর নতুন sound। নতুন sequence এখন পুরনোটার পরে খোলে। Creative Assistant: Install/Update-এ কত % হলো দেখা যাবে; Mac-এ Keychain password-এর ঝামেলা শেষ (একবার আবার login করতে হবে)।",
       "source": {
         "type": "url",
         "url": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261208-1116/com.creativeassistant.premierebar-0.25.0.zip"
