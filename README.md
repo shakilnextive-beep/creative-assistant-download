@@ -2,12 +2,12 @@
 
 Premiere Pro আর Photoshop-এর জন্য Creative Assistant — Pr Kit, PS Bar আর আরও tools।
 
-## ⬇ Download (Creative Assistant 1.4.4)
+## ⬇ Download (Creative Assistant 1.4.5)
 
 | | |
 |---|---|
-| 🍎 **Mac** (Apple Silicon + Intel) | [Creative-Assistant-mac.dmg](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261214-1032/Creative-Assistant-1.4.4-mac.dmg) |
-| 🪟 **Windows** (64-bit) | [Creative-Assistant-windows-setup.exe](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261214-1032/Creative-Assistant-1.4.4-windows-setup.exe) |
+| 🍎 **Mac** (Apple Silicon + Intel) | [Creative-Assistant-mac.dmg](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261217-0901/Creative-Assistant-1.4.5-mac.dmg) |
+| 🪟 **Windows** (64-bit) | [Creative-Assistant-windows-setup.exe](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261217-0901/Creative-Assistant-1.4.5-windows-setup.exe) |
 
 ## Install করার নিয়ম
 
@@ -35,8 +35,8 @@ Photoshop-এ: Plugins → **PS Bar**।
 ## এখনকার version
 | Plugin | Version |
 |---|---|
-| EditX | 0.28.0 |
+| EditX | 0.29.0 |
 | Smart Timeline | 0.1.1 |
 | PS Bar | 0.5.0 |
 
-_Updated 2026-12-14_
+_Updated 2026-12-17_
