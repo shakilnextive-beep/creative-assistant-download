@@ -1,10 +1,12 @@
 {
-  "updated": "2026-12-22T10:46:13.156Z",
+  "updated": "2026-12-22T17:38:30.900Z",
   "manager": {
-    "version": "1.4.8",
-    "mac": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1034/Creative-Assistant-1.4.8-mac.dmg",
-    "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1034/Creative-Assistant-1.4.8-windows-setup.exe",
-    "notes": "নতুন: EditX Search — Premiere-এ Cmd + Shift + Space (Windows-এ Ctrl + Shift + Space) চাপলেই effect, transition, EditX-এর tool আর Premiere-এর কমান্ড খুঁজে এক Enter-এ বসান। শর্টকাট EditX-এর ⚙ থেকে বদলানো যায়। Creative Assistant 1.4.8 ইনস্টল করুন, তারপর EditX Update দিন ও Premiere আবার খুলুন।",
+    "version": "1.4.9",
+    "mac": "",
+    "macPage": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1034/Creative-Assistant-1.4.8-mac.dmg",
+    "macVersion": "1.4.8",
+    "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1737/Creative-Assistant-1.4.9-windows-setup.exe",
+    "notes": "Windows-এর জন্য: EditX Search-এ effect-এর ছবি ও preview এখন দেখায়, Search বন্ধ করার পর শর্টকাট click ছাড়াই আবার কাজ করে, Search দিয়ে খোলা Premiere-এর জানালা Esc / Enter শোনে, EditX ⚙ থেকে Search শর্টকাট বদলানো যায়, আর scroll দাগ গাঢ়। Mac-এ কোনো বদল নেই।",
     "min": "1.4.1"
   },
   "products": [
