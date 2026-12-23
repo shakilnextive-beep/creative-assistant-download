@@ -1,42 +1,40 @@
-# Creative Assistant
+# EditX — Premiere Pro-র জন্য
 
-Premiere Pro আর Photoshop-এর জন্য Creative Assistant — Pr Kit, PS Bar আর আরও tools।
+EditX বসে **Creative Assistant** app দিয়ে। আগে app-টা নামান, তারপর নিচের ধাপগুলো দেখুন।
+
+### 👉 [ছবিসহ পুরো Install গাইড দেখুন](https://shakilnextive-beep.github.io/creative-assistant-download/guide/)
 
 ## ⬇ Download (Creative Assistant 1.4.10)
 
 | | |
 |---|---|
-| 🍎 **Mac** (Apple Silicon + Intel) | [Creative-Assistant-mac.dmg](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-mac.dmg) |
 | 🪟 **Windows** (64-bit) | [Creative-Assistant-windows-setup.exe](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-windows-setup.exe) |
+| 🍎 **Mac** (macOS 13 বা পরের, Apple Silicon + Intel) | [Creative-Assistant-mac.dmg](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-mac.dmg) |
 
-## Install করার নিয়ম
+Premiere Pro 2022 বা তার পরের version লাগবে।
 
-**Mac**
-1. .dmg ফাইলে double-click → "Creative Assistant" টেনে "Applications"-এ ছাড়ুন।
-2. Applications থেকে খুলুন। "Apple could not verify…" এলে: Done → System Settings → Privacy & Security → নিচে **Open Anyway** → Open।
+## সংক্ষেপে নিয়ম
 
-**Windows**
-1. setup.exe-তে double-click। নীল "Windows protected your PC" এলে: **More info → Run anyway**।
-2. Next → Install → Finish।
-
-**তারপর:** Creative Assistant-এ **Install All** → Premiere Pro খুলুন → Window → Extensions → **Premiere Bar**।
-Photoshop-এ: Plugins → **PS Bar**।
+1. Premiere Pro বন্ধ রেখে Creative Assistant install করুন।
+   - **Windows:** নীল "Windows protected your PC" এলে **More info**, তারপর **Run anyway**।
+   - **Mac:** icon টেনে **Applications**-এ ছাড়ুন। খুলতে না দিলে **Done**, তারপর System Settings → Privacy & Security → **Open Anyway**।
+2. App খুলে অ্যাকাউন্ট খুলুন। ইমেইলে আসা **Confirm** লিংকে চাপুন (না পেলে Spam দেখুন)।
+3. EditX-এর পাশে **Active for Install** চেপে Basic বা Pro কিনুন। পেমেন্ট মিলিয়ে দেখার পর EditX চালু হবে।
+4. **Install** চাপুন।
+5. Premiere Pro খুলে **Window → Extensions → EditX**।
 
 ## Update
-নতুন update এলে Pr Kit-এর ডান দিকের 🔔-এ (PS Bar-এ নামের পাশে) **লাল বিন্দু** দেখাবে। 🔔 → Update চাপলে Creative Assistant খুলবে,
-সেখানে **Update** চাপুন, তারপর Premiere / Photoshop একবার বন্ধ করে আবার খুলুন। এখানে আর আসতে হবে না।
 
-## জরুরি কথা
-- Voice Enhance, Pr Track, Pr Subtitle চলার সময় Creative Assistant খোলা রাখুন।
-- Pr Subtitle-এর জন্য নিজের ফ্রি Google Gemini key লাগবে: aistudio.google.com/apikey → Create API key → Pr Subtitle-এর ⚙-এ paste।
-- বাংলা template-এর জন্য "Li Ador Noirrit" font install করা থাকতে হবে।
-- Premiere Pro 2022 বা পরের version (2026-এ পরীক্ষা করা)। PS Bar: Photoshop 2023 বা পরের।
+নতুন update এলে Creative Assistant-এ **Update** বোতাম আসে। Premiere Pro বন্ধ করে সেটা চাপুন। এই পেজে আর আসতে হবে না।
+
+## সাহায্য
+
+WhatsApp: [01310-365792](https://wa.me/8801310365792)
 
 ## এখনকার version
+
 | Plugin | Version |
 |---|---|
 | EditX | 0.32.1 |
-| Smart Timeline | 0.1.1 |
-| PS Bar | 0.5.0 |
 
 _Updated 2026-12-23_
