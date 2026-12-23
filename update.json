@@ -1,12 +1,10 @@
 {
-  "updated": "2026-12-22T18:12:38.914Z",
+  "updated": "2026-12-23T07:02:34.372Z",
   "manager": {
-    "version": "1.4.9",
-    "mac": "",
-    "macPage": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1034/Creative-Assistant-1.4.8-mac.dmg",
-    "macVersion": "1.4.8",
-    "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261222-1737/Creative-Assistant-1.4.9-windows-setup.exe",
-    "notes": "Windows-এর জন্য: EditX Search-এ effect-এর ছবি ও preview এখন দেখায়, Search বন্ধ করার পর শর্টকাট click ছাড়াই আবার কাজ করে, Search দিয়ে খোলা Premiere-এর জানালা Esc / Enter শোনে, EditX ⚙ থেকে Search শর্টকাট বদলানো যায়, আর scroll দাগ গাঢ়। Mac-এ কোনো বদল নেই।",
+    "version": "1.4.10",
+    "mac": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-mac.dmg",
+    "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-windows-setup.exe",
+    "notes": "পেমেন্ট Confirm হলে EditX নিজে থেকে চালু হয়, Key খুঁজে বসাতে হয় না। কেনার ফর্মে লেখা মুছে যায় না, ফাঁকা ঘর লাল হয়ে দেখায়। এক কম্পিউটারে লগআউট করলে অন্য কম্পিউটারের login থাকে। English মোডে দামের লাইন ও Smart Editor-এর কারণ English। Mac-এ EditX Search ও scroll দাগের ছোট উন্নতি।",
     "min": "1.4.1"
   },
   "products": [
