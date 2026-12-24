@@ -18,7 +18,7 @@ Premiere Pro 2022 বা তার পরের version লাগবে।
 1. Premiere Pro বন্ধ রেখে Creative Assistant install করুন।
    - **Windows:** নীল "Windows protected your PC" এলে **More info**, তারপর **Run anyway**।
    - **Mac:** icon টেনে **Applications**-এ ছাড়ুন। খুলতে না দিলে **Done**, তারপর System Settings → Privacy & Security → **Open Anyway**।
-2. App খুলে অ্যাকাউন্ট খুলুন। ইমেইলে আসা **Confirm** লিংকে চাপুন (না পেলে Spam দেখুন)।
+2. App খুলে নাম, ইমেইল ও পাসওয়ার্ড দিয়ে অ্যাকাউন্ট খুলুন।
 3. EditX-এর পাশে **Active for Install** চেপে Basic বা Pro কিনুন। পেমেন্ট মিলিয়ে দেখার পর EditX চালু হবে।
 4. **Install** চাপুন।
 5. Premiere Pro খুলে **Window → Extensions → EditX**।
