@@ -8,14 +8,14 @@ EditX বসে **Creative Assistant** app দিয়ে। আগে app-ট�
 
 | | |
 |---|---|
-| 🪟 **Windows** (64-bit) | [Creative-Assistant-windows-setup.exe](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-windows-setup.exe) |
-| 🍎 **Mac** (macOS 13 বা পরের, Apple Silicon + Intel) | [Creative-Assistant-mac.dmg](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-mac.dmg) |
+| 🪟 **Windows** (64-bit) | [EditX-Windows.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Windows.zip) |
+| 🍎 **Mac** (macOS 13 বা পরের, Apple Silicon + Intel) | [EditX-Mac.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Mac.zip) |
 
-Premiere Pro 2022 বা তার পরের version লাগবে।
+Zip-এর ভেতরে দুটো জিনিস: installer আর ছবিসহ install গাইড (PDF)। Premiere Pro 2022 বা তার পরের version লাগবে।
 
 ## সংক্ষেপে নিয়ম
 
-1. Premiere Pro বন্ধ রেখে Creative Assistant install করুন।
+1. Zip-টা খুলুন (**Windows:** right-click → **Extract All**, **Mac:** double-click)। Premiere Pro বন্ধ রেখে ভেতরের installer চালান।
    - **Windows:** নীল "Windows protected your PC" এলে **More info**, তারপর **Run anyway**।
    - **Mac:** icon টেনে **Applications**-এ ছাড়ুন। খুলতে না দিলে **Done**, তারপর System Settings → Privacy & Security → **Open Anyway**।
 2. App খুলে নাম, ইমেইল ও পাসওয়ার্ড দিয়ে অ্যাকাউন্ট খুলুন।

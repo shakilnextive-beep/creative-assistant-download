@@ -5,7 +5,9 @@
     "mac": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-mac.dmg",
     "win": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/Creative-Assistant-1.4.10-windows-setup.exe",
     "notes": "পেমেন্ট Confirm হলে EditX নিজে থেকে চালু হয়, Key খুঁজে বসাতে হয় না। কেনার ফর্মে লেখা মুছে যায় না, ফাঁকা ঘর লাল হয়ে দেখায়। এক কম্পিউটারে লগআউট করলে অন্য কম্পিউটারের login থাকে। English মোডে দামের লাইন ও Smart Editor-এর কারণ English। Mac-এ EditX Search ও scroll দাগের ছোট উন্নতি।",
-    "min": "1.4.1"
+    "min": "1.4.1",
+    "macZip": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Mac.zip",
+    "winZip": "https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Windows.zip"
   },
   "products": [
     {
