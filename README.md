@@ -2,7 +2,7 @@
 
 EditX বসে **Creative Assistant** app দিয়ে। আগে app-টা নামান, তারপর নিচের ধাপগুলো দেখুন।
 
-### 👉 [ছবিসহ পুরো Install গাইড দেখুন](https://shakilnextive-beep.github.io/creative-assistant-download/guide/)
+### 👉 [ছবিসহ পুরো Install গাইড দেখুন](https://shakilnextive-beep.github.io/editx/)
 
 ## ⬇ Download (Creative Assistant 1.4.10)
 
