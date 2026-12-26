@@ -4,12 +4,12 @@ EditX বসে **Creative Assistant** app দিয়ে। আগে app-ট�
 
 ### 👉 [ছবিসহ পুরো Install গাইড দেখুন](https://shakilnextive-beep.github.io/editx/)
 
-## ⬇ Download (Creative Assistant 1.4.10)
+## ⬇ Download (Creative Assistant 1.4.11)
 
 | | |
 |---|---|
-| 🪟 **Windows** (64-bit) | [EditX-Windows.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Windows.zip) |
-| 🍎 **Mac** (macOS 13 বা পরের, Apple Silicon + Intel) | [EditX-Mac.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261223-0700/EditX-1.4.10-Mac.zip) |
+| 🪟 **Windows** (64-bit) | [EditX-Windows.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261226-1057/EditX-1.4.11-Windows.zip) |
+| 🍎 **Mac** (macOS 13 বা পরের, Apple Silicon + Intel) | [EditX-Mac.zip](https://github.com/shakilnextive-beep/creative-assistant-download/releases/download/r20261226-1057/EditX-1.4.11-Mac.zip) |
 
 Zip-এর ভেতরে দুটো জিনিস: installer আর ছবিসহ install গাইড (PDF)। Premiere Pro 2022 বা তার পরের version লাগবে।
 
@@ -35,6 +35,6 @@ WhatsApp: [01310-365792](https://wa.me/8801310365792)
 
 | Plugin | Version |
 |---|---|
-| EditX | 0.32.1 |
+| EditX | 0.32.2 |
 
-_Updated 2026-12-23_
+_Updated 2026-12-26_
